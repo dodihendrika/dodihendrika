@@ -22,9 +22,8 @@ Menjadi seorang pengembang yang bersemangat dalam membangun solusi digital yang 
 
 Mari terhubung dan berdiskusi tentang teknologi atau peluang kerja sama!
 
-*   **📧 Email:** [email.kamu@example.com]
-*   **💼 LinkedIn:** [linkedin.com/in/username-kamu](https://linkedin.com/in/username-kamu)
-*   **🌐 Website/Portfolio:** [websitekamu.com](https://websitekamu.com)
+*   **📧 Email:** [dodihendrika.koe@gmail.com]
+*   **🌐 Website/Portfolio:** [dodihendrika.github.io]
 
 ---
 
