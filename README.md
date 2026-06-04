@@ -23,7 +23,7 @@ Menjadi seorang pengembang yang bersemangat dalam membangun solusi digital yang 
 Mari terhubung dan berdiskusi tentang teknologi atau peluang kerja sama!
 
 *   **📧 Email:** [dodihendrika.koe@gmail.com]
-*   **🌐 Website/Portfolio:** [dodihendrika.github.io]
+*   **🌐 Website/Portfolio:** [https://dodihendrika.github.io]
 
 ---
 
